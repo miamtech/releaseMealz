@@ -1,0 +1,257 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "ai.mealz.analytics",
+    "module": "mealz-shared-analytics",
+    "version": "4.17.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.7"
+    }
+  },
+  "variants": [
+    {
+      "name": "metadataApiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.10"
+          }
+        },
+        {
+          "group": "io.ktor",
+          "module": "ktor-client-darwin",
+          "version": {
+            "requires": "2.3.10"
+          }
+        },
+        {
+          "group": "io.ktor",
+          "module": "ktor-client-core",
+          "version": {
+            "requires": "2.3.10"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "mealz-shared-analytics-metadata-4.17.0.jar",
+          "url": "mealz-shared-analytics-4.17.0.jar",
+          "size": 11319,
+          "sha512": "a80212a805781af196a57fbec05c9d09ea272933fd223bdf1df51183d5470156cf0fca3eba625fbf01ac265b6e2d01255319cdf76b478ef00d8812c07c1416eb",
+          "sha256": "4a1f2e014379cd4b2495cb1ba1f055cc47f1ecf836f67bc5da94f36b2152aaff",
+          "sha1": "fb569b3278564d245f8bfdf86c2ed1ba505ceff4",
+          "md5": "a5f17a232675ee1b47818fd5afe8e57d"
+        }
+      ]
+    },
+    {
+      "name": "debugApiElements-published",
+      "attributes": {
+        "com.android.build.api.attributes.BuildTypeAttr": "debug",
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../mealz-shared-analytics-android-debug/4.17.0/mealz-shared-analytics-android-debug-4.17.0.module",
+        "group": "ai.mealz.analytics",
+        "module": "mealz-shared-analytics-android-debug",
+        "version": "4.17.0"
+      }
+    },
+    {
+      "name": "debugRuntimeElements-published",
+      "attributes": {
+        "com.android.build.api.attributes.BuildTypeAttr": "debug",
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../mealz-shared-analytics-android-debug/4.17.0/mealz-shared-analytics-android-debug-4.17.0.module",
+        "group": "ai.mealz.analytics",
+        "module": "mealz-shared-analytics-android-debug",
+        "version": "4.17.0"
+      }
+    },
+    {
+      "name": "releaseApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../mealz-shared-analytics-android/4.17.0/mealz-shared-analytics-android-4.17.0.module",
+        "group": "ai.mealz.analytics",
+        "module": "mealz-shared-analytics-android",
+        "version": "4.17.0"
+      }
+    },
+    {
+      "name": "releaseRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../mealz-shared-analytics-android/4.17.0/mealz-shared-analytics-android-4.17.0.module",
+        "group": "ai.mealz.analytics",
+        "module": "mealz-shared-analytics-android",
+        "version": "4.17.0"
+      }
+    },
+    {
+      "name": "iosArm64ApiElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../mealz-shared-analytics-iosarm64/4.17.0/mealz-shared-analytics-iosarm64-4.17.0.module",
+        "group": "ai.mealz.analytics",
+        "module": "mealz-shared-analytics-iosarm64",
+        "version": "4.17.0"
+      }
+    },
+    {
+      "name": "iosArm64MetadataElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../mealz-shared-analytics-iosarm64/4.17.0/mealz-shared-analytics-iosarm64-4.17.0.module",
+        "group": "ai.mealz.analytics",
+        "module": "mealz-shared-analytics-iosarm64",
+        "version": "4.17.0"
+      }
+    },
+    {
+      "name": "iosSimulatorArm64ApiElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../mealz-shared-analytics-iossimulatorarm64/4.17.0/mealz-shared-analytics-iossimulatorarm64-4.17.0.module",
+        "group": "ai.mealz.analytics",
+        "module": "mealz-shared-analytics-iossimulatorarm64",
+        "version": "4.17.0"
+      }
+    },
+    {
+      "name": "iosSimulatorArm64MetadataElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../mealz-shared-analytics-iossimulatorarm64/4.17.0/mealz-shared-analytics-iossimulatorarm64-4.17.0.module",
+        "group": "ai.mealz.analytics",
+        "module": "mealz-shared-analytics-iossimulatorarm64",
+        "version": "4.17.0"
+      }
+    },
+    {
+      "name": "iosX64ApiElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../mealz-shared-analytics-iosx64/4.17.0/mealz-shared-analytics-iosx64-4.17.0.module",
+        "group": "ai.mealz.analytics",
+        "module": "mealz-shared-analytics-iosx64",
+        "version": "4.17.0"
+      }
+    },
+    {
+      "name": "iosX64MetadataElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../mealz-shared-analytics-iosx64/4.17.0/mealz-shared-analytics-iosx64-4.17.0.module",
+        "group": "ai.mealz.analytics",
+        "module": "mealz-shared-analytics-iosx64",
+        "version": "4.17.0"
+      }
+    },
+    {
+      "name": "jsApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.js.compiler": "ir",
+        "org.jetbrains.kotlin.platform.type": "js"
+      },
+      "available-at": {
+        "url": "../../mealz-shared-analytics-js/4.17.0/mealz-shared-analytics-js-4.17.0.module",
+        "group": "ai.mealz.analytics",
+        "module": "mealz-shared-analytics-js",
+        "version": "4.17.0"
+      }
+    },
+    {
+      "name": "jsRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.js.compiler": "ir",
+        "org.jetbrains.kotlin.platform.type": "js"
+      },
+      "available-at": {
+        "url": "../../mealz-shared-analytics-js/4.17.0/mealz-shared-analytics-js-4.17.0.module",
+        "group": "ai.mealz.analytics",
+        "module": "mealz-shared-analytics-js",
+        "version": "4.17.0"
+      }
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../mealz-shared-analytics/4.17.0/mealz-shared-analytics-4.17.0.module",
+    "group": "ai.mealz.analytics",
+    "module": "mealz-shared-analytics",
+    "version": "4.17.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.7"
+    }
+  },
+  "variants": [
+    {
+      "name": "jsApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.js.compiler": "ir",
+        "org.jetbrains.kotlin.platform.type": "js"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-dom-api-compat",
+          "version": {
+            "requires": "2.0.10"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.10"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "mealz-shared-analytics-js-4.17.0.klib",
+          "url": "mealz-shared-analytics-js-4.17.0.klib",
+          "size": 58223,
+          "sha512": "56bb4755eb83afac467291d882c23f479a2af5ae77bc30be18dd5aa5e680beffb0475caa4081242a32e1f5f18b1ddfbf5ac393d7de42e0305234ae2ce769a16c",
+          "sha256": "df35c7b1abb5ac5066990f5ccaebef65c1294aaa24d1f5bc2458af189cfc6353",
+          "sha1": "3e28619a6bc9a80cfa076c6abdb4efddfb86b437",
+          "md5": "9d5a1930c1d6dec8914ecf6601173c47"
+        }
+      ]
+    },
+    {
+      "name": "jsRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.js.compiler": "ir",
+        "org.jetbrains.kotlin.platform.type": "js"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-dom-api-compat",
+          "version": {
+            "requires": "2.0.10"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.10"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "mealz-shared-analytics-js-4.17.0.klib",
+          "url": "mealz-shared-analytics-js-4.17.0.klib",
+          "size": 58223,
+          "sha512": "56bb4755eb83afac467291d882c23f479a2af5ae77bc30be18dd5aa5e680beffb0475caa4081242a32e1f5f18b1ddfbf5ac393d7de42e0305234ae2ce769a16c",
+          "sha256": "df35c7b1abb5ac5066990f5ccaebef65c1294aaa24d1f5bc2458af189cfc6353",
+          "sha1": "3e28619a6bc9a80cfa076c6abdb4efddfb86b437",
+          "md5": "9d5a1930c1d6dec8914ecf6601173c47"
+        }
+      ]
+    }
+  ]
+}
