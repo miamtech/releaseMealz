@@ -1,0 +1,109 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../mealz-shared-analytics/5.0.0/mealz-shared-analytics-5.0.0.module",
+    "group": "ai.mealz.analytics",
+    "module": "mealz-shared-analytics",
+    "version": "5.0.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.7"
+    }
+  },
+  "variants": [
+    {
+      "name": "iosArm64ApiElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "io.ktor",
+          "module": "ktor-client-darwin",
+          "version": {
+            "requires": "2.3.10"
+          }
+        },
+        {
+          "group": "io.ktor",
+          "module": "ktor-client-core",
+          "version": {
+            "requires": "2.3.10"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.10"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "mealz-shared-analytics.klib",
+          "url": "mealz-shared-analytics-iosarm64-5.0.0.klib",
+          "size": 58657,
+          "sha512": "f6af1858acc985e6fab2f4f2f5e4c817c4812f06fa1406892b3b5b0cda9608c272a93e8fd8078a705a1a13d546660d0b771f32d225b0abc8cbb27b13346e7e18",
+          "sha256": "f3549c79935e4eeefb942a0719dc0908284c0f87fdba8b9bfdf19e49e2bfc344",
+          "sha1": "a4670ec73c2f87fb2e2b219a11cdc71bc70927cc",
+          "md5": "f1d9f467a007bc3968c73081e8e792d0"
+        }
+      ]
+    },
+    {
+      "name": "iosArm64MetadataElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "io.ktor",
+          "module": "ktor-client-darwin",
+          "version": {
+            "requires": "2.3.10"
+          }
+        },
+        {
+          "group": "io.ktor",
+          "module": "ktor-client-core",
+          "version": {
+            "requires": "2.3.10"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.10"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "mealz-shared-analytics-iosarm64-5.0.0-metadata.jar",
+          "url": "mealz-shared-analytics-iosarm64-5.0.0-metadata.jar",
+          "size": 4925,
+          "sha512": "8272e058babe959b793e001f1645a3efcbd1b6c27e59fcb90cc79ad3c816e49485d1f85f727e9080d28769f023cb1621fab78fdd1cc8412c1b434f9f95c986cd",
+          "sha256": "29b132e087453dc6bdfae38eccb645b883478341b7753663c78422005a5d0774",
+          "sha1": "0a426caf97f8b756742f1d4c5a7f5a1b28fb6c4b",
+          "md5": "33303aace44a422a1e729433bd88629f"
+        }
+      ]
+    }
+  ]
+}
